@@ -1,0 +1,31 @@
+.jumbotron{
+  margin-top:50px;
+  color:red;
+  background-color: black;
+}
+
+h2{
+  color: black;
+  background: gray;
+  margin:100px;
+}
+
+h4{
+  color: white;
+}
+
+ b{
+  color: orange;
+ }
+
+h3{
+  color: red;
+}
+
+a{
+  float: center;
+
+}
+img{
+  float: center;
+}
